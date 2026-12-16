@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Orchestrator"
+  short_description: "Choose the right design skills for a UI task"
+  default_prompt: "Use $design-orchestrator to select the right design skills for this task and verify the result."
